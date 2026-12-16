@@ -1,3 +1,4 @@
+
 <div align="center">
   
   <img width="100%" alt="Grim Reaper Banner" src="assets/banner.png" />
@@ -5,20 +6,21 @@
   <br/>
   <br/>
   
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2000&pause=500&color=FFFFFF&center=true&vCenter=true&width=500&height=50&lines=Backend+Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2000&pause=500&color=FFFFFF&center=true&vCenter=true&width=500&height=50&lines=Full-Stack+Developer" />
   
   <br/>
   
   <p>
-    <a href="https://go.dev/" target="_blank"><img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
-    <a href="https://www.python.org/" target="_blank"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
-    <a href="https://www.swift.org/" target="_blank"><img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
-    <a href="https://www.postgresql.org/" target="_blank"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
+    <a href="https://www.rust-lang.org/" target="_blank"><img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
+    <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
+    <a href="https://react.dev/" target="_blank"><img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
+    <a href="https://www.sqlite.org/" target="_blank"><img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
   </p>
 
   <p>
+    <a href="https://www.postgresql.org/" target="_blank"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
+    <a href="https://www.linux.org/" target="_blank"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
     <a href="https://www.docker.com/" target="_blank"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
-    <a href="https://redis.io/" target="_blank"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
     <a href="https://git-scm.com/" target="_blank"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&color=0a0f0f&labelColor=0a0f0f" /></a>
   </p>
 
